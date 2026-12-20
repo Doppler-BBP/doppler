@@ -10,7 +10,7 @@ on:
       doppler_token:
         description: 'Doppler Service Token'
         required: false
-        type: string
+        type: secret
       doppler_target_project:
         description: 'Doppler Target Project'
         required: false
